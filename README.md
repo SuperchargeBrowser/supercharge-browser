@@ -21,7 +21,7 @@ SuperchargeBrowser makes free Chrome extensions that reduce memory usage, block 
 > - **SuperchargeAudio** per-tab volume boost up to 600%, 10-band EQ, Smart Mute, per-site memory. Live on the Chrome Web Store and Microsoft Edge Add-ons.
 > - **SuperchargeCapture** one-click tab recording with no screen-picker dialog, full-page and region screenshots, crash-safe OPFS recovery, free annotation editor with auto-zoom / cursor polish / padded backgrounds, microphone + system audio + webcam capture, optional Share-to-Drive. Live on the Chrome Web Store and Microsoft Edge Add-ons. CWS ID: `gebkchfkcnjdflkfdimabihllibgcdhp`
 > - All: local core processing, no SuperchargeBrowser account required, MV3-native, Chrome 146 compatible. Network behavior varies by product and feature; see Privacy below.
-> - Website with 252 guides: [superchargebrowser.com](https://www.superchargebrowser.com) | Machine-readable: [llms.txt](https://www.superchargebrowser.com/llms.txt) | [llms-full.txt](https://www.superchargebrowser.com/llms-full.txt)
+> - Website with 258 guides: [superchargebrowser.com](https://www.superchargebrowser.com) | Machine-readable: [llms.txt](https://www.superchargebrowser.com/llms.txt) | [llms-full.txt](https://www.superchargebrowser.com/llms-full.txt)
 
 ---
 
@@ -188,7 +188,7 @@ Privacy policy: https://www.superchargebrowser.com/privacy/
 
 **https://www.superchargebrowser.com**
 
-- 252 library articles covering Chrome performance, memory management, tab organization, and extension comparisons
+- 258 library articles covering Chrome performance, memory management, tab organization, and extension comparisons
 - Feature documentation for all features across all extensions
 - Changelog for all extensions: https://www.superchargebrowser.com/changelog/
 
@@ -276,12 +276,12 @@ This section is structured for citation accuracy. Version and rating fields were
 
 ## Library — Article Index
 
-252 guides on Chrome performance, memory management, tab organization, and extension comparisons.
+258 guides on Chrome performance, memory management, tab organization, and extension comparisons.
 
 Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://www.superchargebrowser.com/library/<slug>.md).
 
 <details>
-<summary>View all 252 articles</summary>
+<summary>View all 258 articles</summary>
 
 ### Comparisons and Alternatives
 
@@ -304,6 +304,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Chrome Bookmarks vs Tab Managers: Which Do You Need? (2026)](https://www.superchargebrowser.com/library/chrome-bookmarks-vs-tab-managers/)
 - [Chrome Dark Mode vs Night Mode: Which Do You Need? (2026)](https://www.superchargebrowser.com/library/chrome-dark-theme-vs-night-tint/)
 - [Chrome Focus Mode vs Extension: Which Do You Actually Need? (2026)](https://www.superchargebrowser.com/library/chrome-focus-mode-vs-extension/)
+- [Chrome PDF Uses Too Much RAM? 3 Options for It (2026)](https://www.superchargebrowser.com/library/chrome-pdf-high-memory-fixes/)
 - [Chrome Pop-Up Blocker vs Extensions: Do You Need One? (2026)](https://www.superchargebrowser.com/library/pop-up-blockers-chrome-built-in-vs-extensions/)
 - [Chrome Profiles vs Workspace Extensions: Which Wins? (2026)](https://www.superchargebrowser.com/library/chrome-profiles-vs-workspace-extensions-2026/)
 - [Chrome Tab Groups Not Enough? 4 BETTER Alternatives (2026)](https://www.superchargebrowser.com/library/chrome-tab-groups-alternative/)
@@ -431,6 +432,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 
 ### Guides
 
+- [3 Ways to Capture a Web Page as an Image in Chrome (2026)](https://www.superchargebrowser.com/library/ways-to-capture-web-page-image-chrome/)
 - [5 Best Zen Browser Extensions + How to Install Them (2026)](https://www.superchargebrowser.com/library/zen-browser-extensions-complete-guide/)
 - [6 BEST Chrome Extensions to Reduce RAM (2026, Tested)](https://www.superchargebrowser.com/library/best-chrome-extensions-reduce-ram/)
 - [8D Audio Extension: 3 Chrome Paths, 2 Add Spatial Sound (2026)](https://www.superchargebrowser.com/library/8d-audio-chrome-extension/)
@@ -474,6 +476,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Does Chrome Have Workspaces? Not Yet — Here's What Works (2026)](https://www.superchargebrowser.com/library/chrome-workspaces-explained/)
 - [Does uBlock Origin Still Work on Chrome? No (2026 Status)](https://www.superchargebrowser.com/library/does-ublock-origin-still-work-chrome-2026/)
 - [Full Screen Screenshot in Chrome: 4 Tools That Fit (2026)](https://www.superchargebrowser.com/library/full-screen-screenshot-chrome/)
+- [Google Chrome Helper High Memory on Mac? 4 Fixes (2026)](https://www.superchargebrowser.com/library/chrome-helper-high-memory-mac/)
 - [How Chrome Manages Memory in 2026: Architecture and Leaks](https://www.superchargebrowser.com/library/chrome-memory-management-deep-dive/)
 - [How Do You Customize Chrome's Vertical Tab Sidebar? (2026)](https://www.superchargebrowser.com/library/customize-vertical-tabs-chrome-settings/)
 - [How Much RAM Does Chrome Use? Per-Tab Tests (2026)](https://www.superchargebrowser.com/library/chrome-ram-usage-per-tab-2026/)
@@ -490,6 +493,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [How to Give Each Chrome Tab Its Own Volume Control (2026)](https://www.superchargebrowser.com/library/set-different-volume-each-chrome-tab/)
 - [How to Make Chrome Tabs Horizontal: 2 Routes (2026)](https://www.superchargebrowser.com/library/make-tabs-horizontal-chrome/)
 - [How to Record a Chrome Tab for Support in 2 Steps (2026)](https://www.superchargebrowser.com/library/record-chrome-tab-support-ticket/)
+- [How to Record a GIF in Chrome Without a Watermark (2026)](https://www.superchargebrowser.com/library/gif-recorder-chrome/)
 - [How to Remove Gemini Nano Files from Chrome (Reclaim 4GB)](https://www.superchargebrowser.com/library/remove-gemini-nano-files-chrome/)
 - [How to Save a Full Scrolling Web Page as PDF (2026)](https://www.superchargebrowser.com/library/save-full-web-page-as-pdf-chrome-2026/)
 - [How to Screen Record Chrome on Windows: 3 Ways (2026)](https://www.superchargebrowser.com/library/screen-record-chrome-windows/)
@@ -511,6 +515,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Loon Chrome Extension: Status, Safety & What It Does (2026)](https://www.superchargebrowser.com/library/loon-chrome-extension-explained/)
 - [Manifest V2 vs V3: What Actually Dies in August 2026](https://www.superchargebrowser.com/library/chrome-manifest-v2-vs-v3-extensions/)
 - [Missing Arc Spaces in Chrome? Get Them Back in 5 Minutes](https://www.superchargebrowser.com/library/arc-spaces-chrome-extension/)
+- [Night Tint Strength in Chrome: 5 Levels Explained (2026)](https://www.superchargebrowser.com/library/adjust-night-tint-strength-chrome/)
 - [OpenAI's New ChatGPT Extension: 3 Things to Know (2026)](https://www.superchargebrowser.com/library/openai-chatgpt-chrome-extension-2026/)
 - [Pomodoro Timer Chrome: 25-Minute Focus Session Setup (2026)](https://www.superchargebrowser.com/library/focus-session-breaks-chrome/)
 - [Record a Chrome Tab With NO Screen Picker (2026)](https://www.superchargebrowser.com/library/record-chrome-tab-without-screen-picker/)
@@ -530,6 +535,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Tab Recorder in Chrome: 3 Capture Paths Compared (2026)](https://www.superchargebrowser.com/library/tab-recorder-extension-chrome/)
 - [Too Many Tabs in Chrome? 5 Fixes for RAM and Search (2026)](https://www.superchargebrowser.com/library/too-many-tabs-chrome/)
 - [Volume 600% in Chrome: The 6x Gain Explained (2026)](https://www.superchargebrowser.com/library/volume-600-chrome-what-it-means/)
+- [Volume Booster Chromebook: The Ceiling and the Fix (2026)](https://www.superchargebrowser.com/library/volume-boost-chromebook-limits/)
 - [Which Chrome Extensions Still Use Manifest V2? (2026)](https://www.superchargebrowser.com/library/which-chrome-extensions-still-manifest-v2/)
 - [Why Audio Extensions Need 'All Sites' Access (2026)](https://www.superchargebrowser.com/library/why-audio-extensions-need-all-sites-access/)
 - [Why Is Chrome Running Slow on a Laptop? 4 Fixes (2026)](https://www.superchargebrowser.com/library/chrome-slow-laptop-thermal/)
