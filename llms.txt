@@ -1,6 +1,6 @@
 # SuperchargeBrowser
 
-> Last updated: 2026-12-08
+> Last updated: 2026-12-15
 
 > SuperchargeBrowser makes six free browser extensions for Chrome and Edge, and Firefox for five of them: SuperchargePerformance v1.5.6 (tab suspension, ad blocking, YouTube/Twitch video ad blocking, popup blocking, cookie consent auto-rejection, memory optimization) and SuperchargeNavigation v1.4.5 (vertical tabs, persistent workspaces, tab search, session time-travel, default-enabled, disableable browser-account workspace sync via Chrome's storage.sync) and SuperchargeAudio v1.1.3 (per-tab volume boost up to 600%, 10-band EQ, Smart Mute, per-site memory, on Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons) and SuperchargeCapture v1.2.5 (one-click local screen recording with no screen-picker dialog, full-page and region screenshots, crash-safe OPFS recovery, free annotation editor with auto-zoom and cursor polish, optional Share-to-Drive to your own Google Drive) and SuperchargeInspect (local element inspection with fonts, colors, and spacing for your AI coding tool) and SuperchargeFocus v1.0.5 (site blocker and time limits: 25 or 50 minute focus sessions, daily per-site minute allowances, Gentle pause and Strict block modes, per-site dark mode, larger text, higher contrast, night tint, and optional on-device history, live on the Chrome Web Store). Core features process locally; lifecycle pages open the website, which records install events and uses website analytics. Navigation workspace sync uses the browser account, with no SuperchargeBrowser workspace server. Featured & Verified Publisher on Chrome Web Store; 34,000+ combined weekly active users. Founded 2025 in Finland.
 
@@ -127,9 +127,15 @@ Across our extensions: 4.6/5 · 125 store ratings. Checked 2026-11-05 across Chr
 
 ## Library
 
-252 guides on Chrome performance, memory management, and tab organization.
+258 guides on Chrome performance, memory management, and tab organization.
 Raw markdown for any guide, feature page or changelog entry: append `.md` to its path (e.g. https://www.superchargebrowser.com/library/<slug>.md).
 
+- [Night Tint Strength in Chrome: 5 Levels Explained (2026)](https://www.superchargebrowser.com/library/adjust-night-tint-strength-chrome/): Chrome ships no night tint strength slider. The SuperchargeFocus warm overlay maps 0-100 to a 0.70 opacity ceiling. Walk five stops and find your level tonight.
+- [Google Chrome Helper High Memory on Mac? 4 Fixes (2026)](https://www.superchargebrowser.com/library/chrome-helper-high-memory-mac/): Google Chrome Helper (Renderer) tops your Mac's Activity Monitor. What the row means, which tab it is, and 4 ways to cut its memory without quitting Chrome.
+- [Chrome PDF Uses Too Much RAM? 3 Options for It (2026)](https://www.superchargebrowser.com/library/chrome-pdf-high-memory-fixes/): Chrome PDF tab eating RAM? Three paths: accept the cost while reading, download the file, or suspend the idle tab. The right pick depends on your workflow.
+- [How to Record a GIF in Chrome Without a Watermark (2026)](https://www.superchargebrowser.com/library/gif-recorder-chrome/): Chrome GIF recorder: the built-in saves video, not GIF. Four routes make a silent GIF, with on-device export, OS caps, and format checks before you paste.
+- [Volume Booster Chromebook: The Ceiling and the Fix (2026)](https://www.superchargebrowser.com/library/volume-boost-chromebook-limits/): Volume booster on Chromebook: slider maxed, audio still quiet. Per-tab gain to 600%; a soft clipper bounds the peaks. Device stage still caps final loudness.
+- [3 Ways to Capture a Web Page as an Image in Chrome (2026)](https://www.superchargebrowser.com/library/ways-to-capture-web-page-image-chrome/): Capture a web page as an image in Chrome three ways: visible, full-page, or region. Pick the mode, avoid the clipped-viewport or split-header mistake (2026).
 - [How to Block Up to 100 Websites in Chrome at Once (2026)](https://www.superchargebrowser.com/library/block-multiple-websites-chrome-batch/): Block multiple websites in Chrome without the one-by-one grind. Paste the full list at once, remove entries individually, and the list persists across restarts.
 - [Dark Mode for All Websites in Chrome: 3 Steps (2026)](https://www.superchargebrowser.com/library/dark-mode-all-websites-chrome/): Chrome's dark mode darkens the toolbar, not the pages. Get the built-in theme steps, a page-level tint, and per-site exceptions for a dark layer on every site.
 - [How to Use a Volume Booster Extension in Chrome (2026)](https://www.superchargebrowser.com/library/volume-booster-extension-setup-chrome/): Browser volume caps at 100%. A volume booster extension adds per-tab gain up to 600% with a built-in anti-clipping ceiling. Setup in five minutes, Chrome 159.
@@ -144,15 +150,15 @@ Raw markdown for any guide, feature page or changelog entry: append `.md` to its
 - [Tab Recorder in Chrome: 3 Capture Paths Compared (2026)](https://www.superchargebrowser.com/library/tab-recorder-extension-chrome/): Chrome has no built-in tab recorder. Three paths get a tab into a file. Compare scope, tab audio, and output across extension, picker, and OS routes.
 - [Volume 600% in Chrome: The 6x Gain Explained (2026)](https://www.superchargebrowser.com/library/volume-600-chrome-what-it-means/): Volume 600% = 6x gain (≈ +15.6 dB) on the audio signal. The ceiling is clipping, not the slider. How much clean loudness you can pull and where each limit sits.
 - [How to Track Time Spent on Websites in Chrome (2026)](https://www.superchargebrowser.com/library/chrome-activity-log-time-tracking/): Track time on websites in Chrome: a local log gives per-site foreground minutes for today and 7 days. Enable it, set retention, read the list. On-device only.
+
+## Library (additional guides)
+
 - [Pomodoro Timer Chrome: 25-Minute Focus Session Setup (2026)](https://www.superchargebrowser.com/library/focus-session-breaks-chrome/): Pomodoro timer Chrome: a web-tab timer adds a context switch every 25 minutes. A panel runs the 25-minute focus and 5-minute break. Each phase ends on its own.
 - [How to Blur Sensitive Info in a Screen Recording (2026)](https://www.superchargebrowser.com/library/blur-sensitive-info-screen-recording-chrome/): Blur sensitive info in screen recordings before you share: drag a blur box, keyframe it if content moves, export the redacted file. No upload required.
 - [Chrome Dark Mode vs Night Mode: Which Do You Need? (2026)](https://www.superchargebrowser.com/library/chrome-dark-theme-vs-night-tint/): Chrome dark mode darkens the toolbar, not web pages. A night tint covers rendered page content. Learn which layer you need and when Chrome alone is enough.
 - [How to Set a Time Limit on a Website in Chrome (2026)](https://www.superchargebrowser.com/library/website-time-limit-chrome/): Chrome has no website time limit. Site settings cover permissions only. Add a per-site daily cap (1-1440 min, resets daily) without stopping your whole browser.
 - [Switch From Arc to Chrome: Move Bookmarks and Spaces (2026)](https://www.superchargebrowser.com/library/switch-from-arc-to-chrome/): Arc's Export Data saves a link list, not bookmarks. Move your links, passwords and Spaces into Chrome before December 22, 2026.
 - [Ad Blocker Rule Count and Chrome CPU: What 195K Rules Do (2026)](https://www.superchargebrowser.com/library/ad-blocker-rule-count-cpu-chrome/): An ad blocker's rule count shapes how much Chrome CPU each tab burns. It covers the 30K floor, the shared global pool, and why 195K rules stop requests first.
-
-## Library (additional guides)
-
 - [Does Brave Have Extensions? Yes, 3 Things to Know (2026)](https://www.superchargebrowser.com/library/brave-browser-extensions-support/): Brave installs Chrome Web Store extensions directly. The button reads 'Add to Brave.' What breaks silently: MV2 holdovers, optional permissions, and Shields.
 - [Chrome Tab Manager on Small Screens: 3 Layout Fixes (2026)](https://www.superchargebrowser.com/library/chrome-tab-manager-small-screen/): A cramped Chrome tab manager hides tabs in an overflowing strip. Three layouts keep groups and ungrouped tabs visible on small screens. Chrome 156, 2026.
 - [How to Search Chrome Tabs by URL in 2 Quick Steps (2026)](https://www.superchargebrowser.com/library/chrome-tab-search-by-domain/): Search Chrome tabs by URL: Ctrl+Shift+A finds it in one window. Two paths cover the rest: native exact-match, plus fuzzy search across all windows and history.
