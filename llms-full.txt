@@ -75,7 +75,7 @@ Across our extensions: 4.6/5 · 125 store ratings. Checked 2026-11-05 across Chr
 - Microphone, tab sound, and webcam capture
 - Optional Share-to-Drive: upload exports to your own Google Drive (no SuperchargeBrowser servers)
 - Local-first, zero telemetry, no account required
-- Version: 1.2.5
+- Version: 1.2.6
 - Available on Chrome Web Store (live June 22, 2026), Microsoft Edge Add-ons (live June 25, 2026) and Firefox Add-ons
 - Install (Chrome): https://chromewebstore.google.com/detail/full-page-screenshot-scre/gebkchfkcnjdflkfdimabihllibgcdhp
 - Install (Edge): https://microsoftedge.microsoft.com/addons/detail/epkfcbbnmlbofjkcdbdiancjbdpgpkdk
@@ -4688,7 +4688,7 @@ This path is account-restricted: the help pages note that it may only be availab
 
 ## Google Vids vs a Local Chrome Recorder
 
-The table below compares the Vids Chrome extension against a local Chrome recorder (SuperchargeCapture, live store version 1.2.5) on the dimensions that decide where the file ends up.
+The table below compares the Vids Chrome extension against a local Chrome recorder (SuperchargeCapture, live store version 1.2.6) on the dimensions that decide where the file ends up.
 
 | Dimension | Google Vids (Vids extension) | SuperchargeCapture |
 |---|---|---|
@@ -5194,7 +5194,7 @@ You grab a screenshot with a customer's account number in it, and Chrome hands y
 > **Key takeaways**
 > - Chrome DevTools captures area, node, and full-size screenshots as a flat PNG. It documents no edit, markup, or redact step for the saved file.
 > - Windows Snipping Tool offers pen, highlighter, and shape markup plus on-device OCR redact limited to email addresses and phone numbers.
-> - SuperchargeCapture (v1.2.5, free) covers pixelate/blur redaction, crop with aspect presets, and nine annotation tools in one local editor. No account required.
+> - SuperchargeCapture (v1.2.6, free) covers pixelate/blur redaction, crop with aspect presets, and nine annotation tools in one local editor. No account required.
 
 ## Three Routes, Three Edit Layers
 
@@ -5226,7 +5226,7 @@ The OS built-ins cover fast, lightweight markup. Neither documents a tool to obs
 
 ## The Extension Editor: One Pass for All Three
 
-SuperchargeCapture (v1.2.5, free) pairs a local editor with its four capture modes: full-page scroll-and-stitch, visible area, region drag-rectangle, or element click. The editor carries nine annotation tools with keyboard shortcuts: select (V), arrow (A), box (R), ellipse (O), highlight (H), step number (N), text (T), redact/blur (B), and spotlight (S).
+SuperchargeCapture (v1.2.6, free) pairs a local editor with its four capture modes: full-page scroll-and-stitch, visible area, region drag-rectangle, or element click. The editor carries nine annotation tools with keyboard shortcuts: select (V), arrow (A), box (R), ellipse (O), highlight (H), step number (N), text (T), redact/blur (B), and spotlight (S).
 
 The redact tool offers two styles. Pixelate (the default) averages the region down into blocks. Blur (gaussian) applies a soft spread over it. The redaction is baked into the exported PNG. The original pixels are not held in a removable layer. Crop uses aspect presets and supports PNG clipboard export for single-part images.
 
@@ -5287,7 +5287,7 @@ When the region grab is a daily habit, an extension removes the menu round trip.
 
 Region mode lets you drag the rectangle on the page and capture just that area. The same tool has other modes: Visible captures exactly what is on screen with no scrolling, Full-page scrolls and stitches viewports into one tall image, and Element captures a single element on click. The capture saves locally without an account, exports watermark-free, and comes in PNG (the default), JPG, or WebP.
 
-Two limits worth knowing. The store build ships with no host permissions, so it cannot read page contents by default, and there is no usage telemetry: the only data that can leave your machine is a Google Drive share of your own recording that you start. The capture is also blocked on restricted pages: chrome://, edge://, about: URLs, and the Chrome Web Store. On those the shortcut does nothing. The extension is free on Chrome with no paid tier, and the live Chrome Web Store build is 1.2.5 (as of December 2026).
+Two limits worth knowing. The store build ships with no host permissions, so it cannot read page contents by default, and there is no usage telemetry: the only data that can leave your machine is a Google Drive share of your own recording that you start. The capture is also blocked on restricted pages: chrome://, edge://, about: URLs, and the Chrome Web Store. On those the shortcut does nothing. The extension is free on Chrome with no paid tier, and the live Chrome Web Store build is 1.2.6 (as of December 2026).
 
 ## Which route for what
 
@@ -5315,7 +5315,7 @@ Q: Does the OS snipping tool cover a specific area?
 A: On Windows, the Windows logo key + Shift + S starts a snip you drag into a rectangle; the result copies to the clipboard and opens in the Snipping Tool. The Mac has its own system screenshot tool, but its key combination is not covered here.
 
 Q: Is a region-capture extension free?
-A: SuperchargeCapture is free on Chrome with no paid tier, and local screenshots need no account. As of December 2026 the live Chrome Web Store build is version 1.2.5.
+A: SuperchargeCapture is free on Chrome with no paid tier, and local screenshots need no account. As of December 2026 the live Chrome Web Store build is version 1.2.6.
 
 Q: Does the extension read my pages?
 A: The Chrome store build ships with no host permissions, so it cannot read page contents by default, and there is no usage telemetry. The only data that can leave your machine is a Google Drive share of your own recording that you start.
@@ -6268,7 +6268,7 @@ When no single element or sub-element fits the cap, take a wider capture and cro
 
 Chrome DevTools covers the full-page case. Right-click a node in the Elements panel and choose "Capture node screenshot"; it saves to your Downloads folder. For nodes larger than the screen, "Capture node screenshot beyond viewport" shipped in Chrome 89. Full-page screenshot has been available since Chrome 59, and area screenshot in the Command Menu since Chrome 74.
 
-SuperchargeCapture (sibling extension, CWS v1.2.5) adds a full-page capture (suggested key Alt+Shift+F) and a region capture (Alt+Shift+R). Both are Chrome suggested keys and rebindable. Chrome may silently drop one that collides with another extension.
+SuperchargeCapture (sibling extension, CWS v1.2.6) adds a full-page capture (suggested key Alt+Shift+F) and a region capture (Alt+Shift+R). Both are Chrome suggested keys and rebindable. Chrome may silently drop one that collides with another extension.
 
 Once you have the full-page or region PNG, open it in any editor and crop to the element you need. The cropped file is your deliverable.
 
@@ -6730,7 +6730,7 @@ For a quick "grab the whole desktop for a meeting" clip, those steps are accepta
 
 ## Choosing Your Path
 
-If the tab alone is the deliverable and you want the file on your device with no extra steps, SuperchargeCapture (free, a tabCapture-based extension, version 1.2.5 on the Chrome Web Store) is the shortest route. One keypress, local file, no picker. The audio is in the stream by default, the output is WebM or MP4 with no watermark and no duration cap, and the file never leaves your machine unless you share it.
+If the tab alone is the deliverable and you want the file on your device with no extra steps, SuperchargeCapture (free, a tabCapture-based extension, version 1.2.6 on the Chrome Web Store) is the shortest route. One keypress, local file, no picker. The audio is in the stream by default, the output is WebM or MP4 with no watermark and no duration cap, and the file never leaves your machine unless you share it.
 
 If you need the tab plus its sound inside a web-based workflow, the getDisplayMedia picker works. Check the audio box.
 
@@ -7102,7 +7102,7 @@ The export renders the blur locally, frame by frame, on your machine. The record
 
 After export, scrub through the output and check that the blur covers the sensitive content for the full duration it was visible. The standing habit is to verify the export before sharing. No tool can guarantee that every pixel is covered in every frame, and a quick pass through the timeline catches a region that ended one frame too early or a keyframe that missed the target's actual path.
 
-The live store version of the capture extension is 1.2.5.
+The live store version of the capture extension is 1.2.6.
 
 ## Before You Hit Send
 
@@ -9779,7 +9779,7 @@ To resolve the collision:
 2. Pick the one you use less, or the one whose command you can reach through a different path.
 3. Rebind that extension's command to a free combo using the pencil-icon flow from Fix 1.
 
-A concrete example: SuperchargeNavigation (v1.4.5) registers Alt+K for quick-search, Alt+B for the side panel, Alt+G for smart-grouping, and Alt+Shift+G for degrouping tabs. SuperchargeCapture (v1.2.5) registers Alt+Shift+S, Alt+Shift+F, Alt+Shift+R, and Alt+Shift+V for its four commands. If another extension already holds Alt+Shift+S, Capture's visible-area screenshot command is the one dropped, and its binding shows empty. Move the other extension off that combo, then assign Alt+Shift+S to Capture's command at chrome://extensions/shortcuts.
+A concrete example: SuperchargeNavigation (v1.4.5) registers Alt+K for quick-search, Alt+B for the side panel, Alt+G for smart-grouping, and Alt+Shift+G for degrouping tabs. SuperchargeCapture (v1.2.6) registers Alt+Shift+S, Alt+Shift+F, Alt+Shift+R, and Alt+Shift+V for its four commands. If another extension already holds Alt+Shift+S, Capture's visible-area screenshot command is the one dropped, and its binding shows empty. Move the other extension off that combo, then assign Alt+Shift+S to Capture's command at chrome://extensions/shortcuts.
 
 For the complete set of Chrome built-in shortcuts that always take priority over extension shortcuts, see [Chrome Keyboard Shortcuts: 70+ That Actually Work](/library/chrome-keyboard-shortcuts-guide/).
 
@@ -12475,7 +12475,7 @@ A screenshot watermark is a sales device. The extension could export a clean ima
 
 | Extension | Users (Aug 2026) | Watermark | What the free tier withholds |
 |---|---|---|---|
-| SuperchargeCapture | New (v1.2.5) | None | Nothing: all modes, editor, export free |
+| SuperchargeCapture | New (v1.2.6) | None | Nothing: all modes, editor, export free |
 | GoFullPage | 11,000,000 | None | Exporting *annotated* images (Premium, ~$1/mo) |
 | Lightshot | 2,000,000 | None | Full-page capture doesn't exist; uploads are public links |
 | Scrnli | 1,000,000 | None | Nothing significant on screenshots |
@@ -12559,7 +12559,7 @@ The use case is the same everywhere: a tutorial, a Loom-style async update, a bu
 
 ## SuperchargeCapture: a Local Bubble, No Account
 
-[SuperchargeCapture](/capture/) (v1.2.5) records the current tab through `chrome.tabCapture`, so recording starts without a "choose what to share" picker. Turn on the camera and a **live bubble appears on the page itself: draggable and resizable mid-take**, so you can pull it off a button it is covering, and it is baked into the video exactly where you placed it. A device picker handles external cameras, and an on-device blur softens your background without sending a frame anywhere.
+[SuperchargeCapture](/capture/) (v1.2.6) records the current tab through `chrome.tabCapture`, so recording starts without a "choose what to share" picker. Turn on the camera and a **live bubble appears on the page itself: draggable and resizable mid-take**, so you can pull it off a button it is covering, and it is baked into the video exactly where you placed it. A device picker handles external cameras, and an on-device blur softens your background without sending a frame anywhere.
 
 Mic and tab audio record alongside. Export goes to MP4, WebM, or [GIF](/library/screen-recording-to-gif-slack-discord-2026/), written to local storage: no account, no watermark, no recording cap, nothing uploaded.
 
@@ -12573,7 +12573,7 @@ Screenity (v4.6.4, ~200,000 users) is the open-source pick, and its free tier is
 
 | Extension | Webcam PiP | Free-tier limits (checked Aug 7, 2026) | Account | Video lives |
 |---|---|---|---|---|
-| SuperchargeCapture v1.2.5 | Draggable, resizable bubble (tab) | No cap, no watermark | No | Your device |
+| SuperchargeCapture v1.2.6 | Draggable, resizable bubble (tab) | No cap, no watermark | No | Your device |
 | Screenity v4.6.4 | Movable overlay | No cap, no watermark | No | Your device |
 | Loom v5.5.203 | Circular bubble | 25 videos total, 5 min each | Yes | Loom cloud |
 | Screencastify | Bubble overlay | 10 videos, 30 min each, watermark | Yes (Google) | Cloud |
@@ -12831,7 +12831,7 @@ Scribe ranks well for "Chrome screen recorder" searches, but its own tool page s
 
 Scribe is a documentation tool, and a popular one: its Chrome Web Store listing shows 1,000,000 users as of August 7, 2026. You click Start Capture, work through a process, click Complete Capture, and Scribe assembles an illustrated how-to. One screenshot per click, instructions written for you, published as a web page you share by link or embed. That is the whole product, and the reason it markets to recorder searches is that people documenting a process often think they need a video first.
 
-SuperchargeCapture (v1.2.5 as of November 2026) sits on the other side of the term. It records video and takes screenshots, then hands you the files.
+SuperchargeCapture (v1.2.6 as of December 2026) sits on the other side of the term. It records video and takes screenshots, then hands you the files.
 
 | | Scribe | SuperchargeCapture |
 |---|---|---|
@@ -33178,7 +33178,7 @@ No account · No watermark · Stays on your machine
 * [ Microsoft Edge Free ](https://microsoftedge.microsoft.com/addons/detail/epkfcbbnmlbofjkcdbdiancjbdpgpkdk)
 * [ Firefox Free ](https://addons.mozilla.org/en-US/firefox/addon/supercharge-capture/)
 * 5.0★ rating 10 ratings
-* Version 1.2.5
+* Version 1.2.6
 
 Zero-friction recording
 
@@ -33311,7 +33311,7 @@ Recent
 
 ·
 
-v1.2.5
+v1.2.6
 
 shop.example.com/product  25%
 
@@ -33423,82 +33423,83 @@ Suspends idle tabs, blocks ads, and tames sites. Each suspended tab frees 90 to 
 
 ## Past releases
 
-1. [Performancev1.5.6Sleep Idle Tabs by HandNov 17, 2026](/changelog/performance/1.5.6/)
-2. [Focusv1.0.5Pages Load Faster With Dark, and Focus Stays IdleNov 13, 2026](/changelog/focus/1.0.5/)
-3. [Navigationv1.4.5The Side Rail Opens on Every TabNov 13, 2026](/changelog/navigation/1.4.5/)
-4. [Performancev1.5.5Facebook Shows Your Contacts AgainNov 13, 2026](/changelog/performance/1.5.5/)
-5. [Capturev1.2.5Firefox Recordings Open at Full Length in the EditorNov 11, 2026](/changelog/capture/1.2.5/)
-6. [Focusv1.0.4Dark Theme While Slow Pages Load in Firefox ESRNov 11, 2026](/changelog/focus/1.0.4/)
-7. [Performancev1.5.4Shorts Play Again and Tabs Sleep on TimeNov 11, 2026](/changelog/performance/1.5.4/)
-8. [Audiov1.1.3A Boost That Tells the TruthNov 10, 2026](/changelog/audio/1.1.3/)
-9. [Performancev1.5.3Sites turned off list now fills the popupNov 4, 2026](/changelog/performance/1.5.3/)
-10. [Focusv1.0.2Smoother Dark Theme on Chart-Heavy PagesNov 2, 2026](/changelog/focus/1.0.2/)
-11. [Focusv1.0.1Faster Dark Theme and Six More LanguagesNov 1, 2026](/changelog/focus/1.0.1/)
-12. [Performancev1.5.2SuperchargePerformance in Six More LanguagesNov 1, 2026](/changelog/performance/1.5.2/)
-13. [Audiov1.1.2SuperchargeAudio in Six More LanguagesOct 30, 2026](/changelog/audio/1.1.2/)
-14. [Capturev1.2.4SuperchargeCapture in Six More LanguagesOct 30, 2026](/changelog/capture/1.2.4/)
-15. [Inspectv1.0.2SuperchargeInspect in Six More LanguagesOct 30, 2026](/changelog/inspect/1.0.2/)
-16. [Navigationv1.4.4SuperchargeNavigation in Six More LanguagesOct 30, 2026](/changelog/navigation/1.4.4/)
-17. [Audiov1.1.1Boost Keeps Working on Spotify and Similar SitesOct 26, 2026](/changelog/audio/1.1.1/)
-18. [Focusv1.0.0Block the Sites That Pull You AwayOct 26, 2026](/changelog/focus/1.0.0/)
-19. [Navigationv1.4.3Big Workspaces Open in a SecondOct 21, 2026](/changelog/navigation/1.4.3/)
-20. [Capturev1.2.3Drag an Area Works Where It Used to FailOct 17, 2026](/changelog/capture/1.2.3/)
-21. [Performancev1.5.1Blocklists and cookie banner rules refreshedOct 16, 2026](/changelog/performance/1.5.1/)
-22. [Navigationv1.4.2Your Bookmarks Bar Returns to the New Tab PageOct 13, 2026](/changelog/navigation/1.4.2/)
-23. [Inspectv1.0.1Arrows Now Move SidewaysOct 10, 2026](/changelog/inspect/1.0.1/)
-24. [Inspectv1.0.0Pick Any Element, Take It With YouOct 9, 2026](/changelog/inspect/1.0.0/)
-25. [Capturev1.2.2Your Selection Holds Even When You PauseOct 8, 2026](/changelog/capture/1.2.2/)
-26. [Capturev1.2.1Screenshots That Get the Whole ThingOct 6, 2026](/changelog/capture/1.2.1/)
-27. [Navigationv1.4.1Your Keys Stay in NavOct 6, 2026](/changelog/navigation/1.4.1/)
-28. [Navigationv1.4.0Nav, Redesigned From the Side Panel OutOct 3, 2026](/changelog/navigation/1.4.0/)
-29. [Performancev1.5.0Redesigned From the Popup to the PageOct 3, 2026](/changelog/performance/1.5.0/)
-30. [Audiov1.1.0The Audio Popup, RedesignedOct 2, 2026](/changelog/audio/1.1.0/)
-31. [Capturev1.2.0Every Screen of Capture, RedesignedOct 2, 2026](/changelog/capture/1.2.0/)
-32. [Audiov1.0.8Capture Mode Stays On Between TracksSep 25, 2026](/changelog/audio/1.0.8/)
-33. [Navigationv1.3.5Safer Sync, Gentler Workspaces & a Calmer First RunSep 23, 2026](/changelog/navigation/1.3.5/)
-34. [Performancev1.4.9Changes apply right awaySep 23, 2026](/changelog/performance/1.4.9/)
-35. [Audiov1.0.7Spotify Works With the Normal ControlsSep 22, 2026](/changelog/audio/1.0.7/)
-36. [Capturev1.1.3Full-page screenshots stay true to the pageSep 18, 2026](/changelog/capture/1.1.3/)
-37. [Performancev1.4.8Autoplay stays off after a clickSep 18, 2026](/changelog/performance/1.4.8/)
-38. [Performancev1.4.7Video Calls Stay AliveAug 26, 2026](/changelog/performance/1.4.7/)
-39. [Audiov1.0.6Boost What the Normal Boost Can't ReachAug 25, 2026](/changelog/audio/1.0.6/)
-40. [Capturev1.1.2Routine maintenanceAug 25, 2026](/changelog/capture/1.1.2/)
-41. [Capturev1.1.1A rebuilt editor — timeline editing, offline captions & moreAug 14, 2026](/changelog/capture/1.1.1/)
-42. [Navigationv1.3.4Learn Nav, Workspace Undo & an Opt-In New Tab PageAug 10, 2026](/changelog/navigation/1.3.4/)
-43. [Performancev1.4.6Ad Blocking That Repairs ItselfAug 7, 2026](/changelog/performance/1.4.6/)
-44. [Audiov1.0.5Save Your Own EQ PresetsAug 6, 2026](/changelog/audio/1.0.5/)
-45. [Navigationv1.3.3Search Goes to Your Default EngineJun 29, 2026](/changelog/navigation/1.3.3/)
-46. [Audiov1.0.4Glitch-Free EQ While You Drag the SlidersJun 25, 2026](/changelog/audio/1.0.4/)
-47. [Capturev1.0.2Smoother auto-zoom & calmer permission asksJun 25, 2026](/changelog/capture/1.0.2/)
-48. [Navigationv1.3.2Your Open Tabs Are Backed Up Before a Sync RestoreJun 25, 2026](/changelog/navigation/1.3.2/)
-49. [Performancev1.4.5Refreshed Blocklists & Popup PolishJun 25, 2026](/changelog/performance/1.4.5/)
-50. [Audiov1.0.3Smoother Channel Switching and Consistent 8D Spatial ToneJun 22, 2026](/changelog/audio/1.0.3/)
-51. [Capturev1.0.0Screenshots, Screen Recording & Annotation, All LocalJun 22, 2026](/changelog/capture/1.0.0/)
-52. [Capturev1.0.1Reliable Drive sharing & a tidier editorJun 22, 2026](/changelog/capture/1.0.1/)
-53. [Navigationv1.3.1Discoverable Rename, a Best-Match Palette & a Type-to-Select HUDJun 19, 2026](/changelog/navigation/1.3.1/)
-54. [Performancev1.4.4Auto-Reject Cookie Banners On by DefaultJun 19, 2026](/changelog/performance/1.4.4/)
-55. [Performancev1.4.3Whitelist Wildcard Fix & Smarter Per-Site DefaultsJun 15, 2026](/changelog/performance/1.4.3/)
-56. [Navigationv1.3.0The In-Page Sidebar — Nav Lives Inside the Page NowJun 11, 2026](/changelog/navigation/1.3.0/)
-57. [Performancev1.4.2Instant Whitelisting, Fewer False Hides & Stop Autoplay RebuiltJun 11, 2026](/changelog/performance/1.4.2/)
-58. [Audiov1.0.2SuperchargeAudio — Live on the Chrome Web StoreJun 10, 2026](/changelog/audio/1.0.2/)
-59. [Audiov1.0.1SuperchargeAudio — Clean High Boost and Protected-Audio SupportJun 8, 2026](/changelog/audio/1.0.1/)
-60. [Audiov1.0.0SuperchargeAudio — Volume, EQ, and Spatial Controls for Every TabMay 28, 2026](/changelog/audio/1.0.0/)
-61. [Performancev1.4.1Scroll Restore, Smarter Media Detection & Overlay Scroll FixMay 28, 2026](/changelog/performance/1.4.1/)
-62. [Navigationv1.2.2Auto-Open Workspace on Launch & Two Bug FixesMay 25, 2026](/changelog/navigation/1.2.2/)
-63. [Performancev1.4.0Adaptive Suspension, Ambient Feedback & Popup RedesignMay 24, 2026](/changelog/performance/1.4.0/)
-64. [Navigationv1.2.1Edge Support, NTP Restore Button & Per-Site Pause RebindMay 21, 2026](/changelog/navigation/1.2.1/)
-65. [Navigationv1.2.0Hint Mode, Type-to-Select & a Real Keyboard LayerMay 10, 2026](/changelog/navigation/1.2.0/)
-66. [Performancev1.3.259 Locales & Listing RewriteApr 30, 2026](/changelog/performance/1.3.2/)
-67. [Navigationv1.1.0Cross-Device Sync, New Tab Page & Multi-Window WorkspacesApr 24, 2026](/changelog/navigation/1.1.0/)
-68. [Performancev1.3.1Stability, Speed & Stronger Ad BlockingApr 17, 2026](/changelog/performance/1.3.1/)
-69. [Performancev1.3.0Video Ad Blocking, Popup Blocker & Cookie Consent UpgradeApr 16, 2026](/changelog/performance/1.3.0/)
-70. [Performancev1.2.2Theme-Aware Icons, Cross-Promo & Fresh BlocklistsMar 17, 2026](/changelog/performance/1.2.2/)
-71. [Navigationv1.0.0Initial Release — Vertical Tabs, Workspaces & Instant SearchMar 13, 2026](/changelog/navigation/1.0.0/)
-72. [Performancev1.2.1Rebrand, Refreshed Blocklists & Stability FixesMar 12, 2026](/changelog/performance/1.2.1/)
-73. [Performancev1.2.0WXT Migration, Cookie Autopilot & Zero-Latency NavigationFeb 28, 2026](/changelog/performance/1.2.0/)
-74. [Performancev1.1.0Performance Dashboard, Global Controls & 27 LanguagesJan 15, 2026](/changelog/performance/1.1.0/)
+1. [Capturev1.2.6Full-Page Screenshots Stay One Image LongerDec 22, 2026](/changelog/capture/1.2.6/)
+2. [Performancev1.5.6Sleep Idle Tabs by HandNov 17, 2026](/changelog/performance/1.5.6/)
+3. [Focusv1.0.5Pages Load Faster With Dark, and Focus Stays IdleNov 13, 2026](/changelog/focus/1.0.5/)
+4. [Navigationv1.4.5The Side Rail Opens on Every TabNov 13, 2026](/changelog/navigation/1.4.5/)
+5. [Performancev1.5.5Facebook Shows Your Contacts AgainNov 13, 2026](/changelog/performance/1.5.5/)
+6. [Capturev1.2.5Firefox Recordings Open at Full Length in the EditorNov 11, 2026](/changelog/capture/1.2.5/)
+7. [Focusv1.0.4Dark Theme While Slow Pages Load in Firefox ESRNov 11, 2026](/changelog/focus/1.0.4/)
+8. [Performancev1.5.4Shorts Play Again and Tabs Sleep on TimeNov 11, 2026](/changelog/performance/1.5.4/)
+9. [Audiov1.1.3A Boost That Tells the TruthNov 10, 2026](/changelog/audio/1.1.3/)
+10. [Performancev1.5.3Sites turned off list now fills the popupNov 4, 2026](/changelog/performance/1.5.3/)
+11. [Focusv1.0.2Smoother Dark Theme on Chart-Heavy PagesNov 2, 2026](/changelog/focus/1.0.2/)
+12. [Focusv1.0.1Faster Dark Theme and Six More LanguagesNov 1, 2026](/changelog/focus/1.0.1/)
+13. [Performancev1.5.2SuperchargePerformance in Six More LanguagesNov 1, 2026](/changelog/performance/1.5.2/)
+14. [Audiov1.1.2SuperchargeAudio in Six More LanguagesOct 30, 2026](/changelog/audio/1.1.2/)
+15. [Capturev1.2.4SuperchargeCapture in Six More LanguagesOct 30, 2026](/changelog/capture/1.2.4/)
+16. [Inspectv1.0.2SuperchargeInspect in Six More LanguagesOct 30, 2026](/changelog/inspect/1.0.2/)
+17. [Navigationv1.4.4SuperchargeNavigation in Six More LanguagesOct 30, 2026](/changelog/navigation/1.4.4/)
+18. [Audiov1.1.1Boost Keeps Working on Spotify and Similar SitesOct 26, 2026](/changelog/audio/1.1.1/)
+19. [Focusv1.0.0Block the Sites That Pull You AwayOct 26, 2026](/changelog/focus/1.0.0/)
+20. [Navigationv1.4.3Big Workspaces Open in a SecondOct 21, 2026](/changelog/navigation/1.4.3/)
+21. [Capturev1.2.3Drag an Area Works Where It Used to FailOct 17, 2026](/changelog/capture/1.2.3/)
+22. [Performancev1.5.1Blocklists and cookie banner rules refreshedOct 16, 2026](/changelog/performance/1.5.1/)
+23. [Navigationv1.4.2Your Bookmarks Bar Returns to the New Tab PageOct 13, 2026](/changelog/navigation/1.4.2/)
+24. [Inspectv1.0.1Arrows Now Move SidewaysOct 10, 2026](/changelog/inspect/1.0.1/)
+25. [Inspectv1.0.0Pick Any Element, Take It With YouOct 9, 2026](/changelog/inspect/1.0.0/)
+26. [Capturev1.2.2Your Selection Holds Even When You PauseOct 8, 2026](/changelog/capture/1.2.2/)
+27. [Capturev1.2.1Screenshots That Get the Whole ThingOct 6, 2026](/changelog/capture/1.2.1/)
+28. [Navigationv1.4.1Your Keys Stay in NavOct 6, 2026](/changelog/navigation/1.4.1/)
+29. [Navigationv1.4.0Nav, Redesigned From the Side Panel OutOct 3, 2026](/changelog/navigation/1.4.0/)
+30. [Performancev1.5.0Redesigned From the Popup to the PageOct 3, 2026](/changelog/performance/1.5.0/)
+31. [Audiov1.1.0The Audio Popup, RedesignedOct 2, 2026](/changelog/audio/1.1.0/)
+32. [Capturev1.2.0Every Screen of Capture, RedesignedOct 2, 2026](/changelog/capture/1.2.0/)
+33. [Audiov1.0.8Capture Mode Stays On Between TracksSep 25, 2026](/changelog/audio/1.0.8/)
+34. [Navigationv1.3.5Safer Sync, Gentler Workspaces & a Calmer First RunSep 23, 2026](/changelog/navigation/1.3.5/)
+35. [Performancev1.4.9Changes apply right awaySep 23, 2026](/changelog/performance/1.4.9/)
+36. [Audiov1.0.7Spotify Works With the Normal ControlsSep 22, 2026](/changelog/audio/1.0.7/)
+37. [Capturev1.1.3Full-page screenshots stay true to the pageSep 18, 2026](/changelog/capture/1.1.3/)
+38. [Performancev1.4.8Autoplay stays off after a clickSep 18, 2026](/changelog/performance/1.4.8/)
+39. [Performancev1.4.7Video Calls Stay AliveAug 26, 2026](/changelog/performance/1.4.7/)
+40. [Audiov1.0.6Boost What the Normal Boost Can't ReachAug 25, 2026](/changelog/audio/1.0.6/)
+41. [Capturev1.1.2Routine maintenanceAug 25, 2026](/changelog/capture/1.1.2/)
+42. [Capturev1.1.1A rebuilt editor — timeline editing, offline captions & moreAug 14, 2026](/changelog/capture/1.1.1/)
+43. [Navigationv1.3.4Learn Nav, Workspace Undo & an Opt-In New Tab PageAug 10, 2026](/changelog/navigation/1.3.4/)
+44. [Performancev1.4.6Ad Blocking That Repairs ItselfAug 7, 2026](/changelog/performance/1.4.6/)
+45. [Audiov1.0.5Save Your Own EQ PresetsAug 6, 2026](/changelog/audio/1.0.5/)
+46. [Navigationv1.3.3Search Goes to Your Default EngineJun 29, 2026](/changelog/navigation/1.3.3/)
+47. [Audiov1.0.4Glitch-Free EQ While You Drag the SlidersJun 25, 2026](/changelog/audio/1.0.4/)
+48. [Capturev1.0.2Smoother auto-zoom & calmer permission asksJun 25, 2026](/changelog/capture/1.0.2/)
+49. [Navigationv1.3.2Your Open Tabs Are Backed Up Before a Sync RestoreJun 25, 2026](/changelog/navigation/1.3.2/)
+50. [Performancev1.4.5Refreshed Blocklists & Popup PolishJun 25, 2026](/changelog/performance/1.4.5/)
+51. [Audiov1.0.3Smoother Channel Switching and Consistent 8D Spatial ToneJun 22, 2026](/changelog/audio/1.0.3/)
+52. [Capturev1.0.0Screenshots, Screen Recording & Annotation, All LocalJun 22, 2026](/changelog/capture/1.0.0/)
+53. [Capturev1.0.1Reliable Drive sharing & a tidier editorJun 22, 2026](/changelog/capture/1.0.1/)
+54. [Navigationv1.3.1Discoverable Rename, a Best-Match Palette & a Type-to-Select HUDJun 19, 2026](/changelog/navigation/1.3.1/)
+55. [Performancev1.4.4Auto-Reject Cookie Banners On by DefaultJun 19, 2026](/changelog/performance/1.4.4/)
+56. [Performancev1.4.3Whitelist Wildcard Fix & Smarter Per-Site DefaultsJun 15, 2026](/changelog/performance/1.4.3/)
+57. [Navigationv1.3.0The In-Page Sidebar — Nav Lives Inside the Page NowJun 11, 2026](/changelog/navigation/1.3.0/)
+58. [Performancev1.4.2Instant Whitelisting, Fewer False Hides & Stop Autoplay RebuiltJun 11, 2026](/changelog/performance/1.4.2/)
+59. [Audiov1.0.2SuperchargeAudio — Live on the Chrome Web StoreJun 10, 2026](/changelog/audio/1.0.2/)
+60. [Audiov1.0.1SuperchargeAudio — Clean High Boost and Protected-Audio SupportJun 8, 2026](/changelog/audio/1.0.1/)
+61. [Audiov1.0.0SuperchargeAudio — Volume, EQ, and Spatial Controls for Every TabMay 28, 2026](/changelog/audio/1.0.0/)
+62. [Performancev1.4.1Scroll Restore, Smarter Media Detection & Overlay Scroll FixMay 28, 2026](/changelog/performance/1.4.1/)
+63. [Navigationv1.2.2Auto-Open Workspace on Launch & Two Bug FixesMay 25, 2026](/changelog/navigation/1.2.2/)
+64. [Performancev1.4.0Adaptive Suspension, Ambient Feedback & Popup RedesignMay 24, 2026](/changelog/performance/1.4.0/)
+65. [Navigationv1.2.1Edge Support, NTP Restore Button & Per-Site Pause RebindMay 21, 2026](/changelog/navigation/1.2.1/)
+66. [Navigationv1.2.0Hint Mode, Type-to-Select & a Real Keyboard LayerMay 10, 2026](/changelog/navigation/1.2.0/)
+67. [Performancev1.3.259 Locales & Listing RewriteApr 30, 2026](/changelog/performance/1.3.2/)
+68. [Navigationv1.1.0Cross-Device Sync, New Tab Page & Multi-Window WorkspacesApr 24, 2026](/changelog/navigation/1.1.0/)
+69. [Performancev1.3.1Stability, Speed & Stronger Ad BlockingApr 17, 2026](/changelog/performance/1.3.1/)
+70. [Performancev1.3.0Video Ad Blocking, Popup Blocker & Cookie Consent UpgradeApr 16, 2026](/changelog/performance/1.3.0/)
+71. [Performancev1.2.2Theme-Aware Icons, Cross-Promo & Fresh BlocklistsMar 17, 2026](/changelog/performance/1.2.2/)
+72. [Navigationv1.0.0Initial Release — Vertical Tabs, Workspaces & Instant SearchMar 13, 2026](/changelog/navigation/1.0.0/)
+73. [Performancev1.2.1Rebrand, Refreshed Blocklists & Stability FixesMar 12, 2026](/changelog/performance/1.2.1/)
+74. [Performancev1.2.0WXT Migration, Cookie Autopilot & Zero-Latency NavigationFeb 28, 2026](/changelog/performance/1.2.0/)
+75. [Performancev1.1.0Performance Dashboard, Global Controls & 27 LanguagesJan 15, 2026](/changelog/performance/1.1.0/)
 
-75 releases since launch
+76 releases since launch
 
 Found a bug or have feedback? <support@superchargebrowser.com>
 
