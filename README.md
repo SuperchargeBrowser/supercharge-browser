@@ -21,7 +21,7 @@ SuperchargeBrowser makes free Chrome extensions that reduce memory usage, block 
 > - **SuperchargeAudio** per-tab volume boost up to 600%, 10-band EQ, Smart Mute, per-site memory. Live on the Chrome Web Store and Microsoft Edge Add-ons.
 > - **SuperchargeCapture** one-click tab recording with no screen-picker dialog, full-page and region screenshots, crash-safe OPFS recovery, free annotation editor with auto-zoom / cursor polish / padded backgrounds, microphone + system audio + webcam capture, optional Share-to-Drive. Live on the Chrome Web Store and Microsoft Edge Add-ons. CWS ID: `gebkchfkcnjdflkfdimabihllibgcdhp`
 > - All: local core processing, no SuperchargeBrowser account required, MV3-native, Chrome 146 compatible. Network behavior varies by product and feature; see Privacy below.
-> - Website with 262 guides: [superchargebrowser.com](https://www.superchargebrowser.com) | Machine-readable: [llms.txt](https://www.superchargebrowser.com/llms.txt) | [llms-full.txt](https://www.superchargebrowser.com/llms-full.txt)
+> - Website with 267 guides: [superchargebrowser.com](https://www.superchargebrowser.com) | Machine-readable: [llms.txt](https://www.superchargebrowser.com/llms.txt) | [llms-full.txt](https://www.superchargebrowser.com/llms-full.txt)
 
 ---
 
@@ -188,7 +188,7 @@ Privacy policy: https://www.superchargebrowser.com/privacy/
 
 **https://www.superchargebrowser.com**
 
-- 262 library articles covering Chrome performance, memory management, tab organization, and extension comparisons
+- 267 library articles covering Chrome performance, memory management, tab organization, and extension comparisons
 - Feature documentation for all features across all extensions
 - Changelog for all extensions: https://www.superchargebrowser.com/changelog/
 
@@ -276,12 +276,12 @@ This section is structured for citation accuracy. Version and rating fields were
 
 ## Library — Article Index
 
-262 guides on Chrome performance, memory management, tab organization, and extension comparisons.
+267 guides on Chrome performance, memory management, tab organization, and extension comparisons.
 
 Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://www.superchargebrowser.com/library/<slug>.md).
 
 <details>
-<summary>View all 262 articles</summary>
+<summary>View all 267 articles</summary>
 
 ### Comparisons and Alternatives
 
@@ -459,10 +459,12 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Chrome Extension No Longer Available? 3 Checks (2026)](https://www.superchargebrowser.com/library/chrome-web-store-deleted-my-extension-2026/)
 - [Chrome Focus Mode: One Shortcut Hides All Off-Task Tabs (2026)](https://www.superchargebrowser.com/library/focus-mode-chrome/)
 - [Chrome Keyboard Shortcuts: 70+ That Actually Work (2026)](https://www.superchargebrowser.com/library/chrome-keyboard-shortcuts-guide/)
+- [Chrome New Tab Page Tabs: 5 Built-in Routes (2026)](https://www.superchargebrowser.com/library/manage-tabs-from-chrome-new-tab-page/)
 - [Chrome Privacy Extensions Ranked by Data Collection (2026)](https://www.superchargebrowser.com/library/privacy-extensions-that-collect-data/)
 - [Chrome Release Dates (2026): Every Version + What's Next](https://www.superchargebrowser.com/library/chrome-149-whats-coming-tab-users/)
 - [Chrome Screen Recorder Extension: 4 Controls (2026)](https://www.superchargebrowser.com/library/chrome-screen-recorder-extension-explainer/)
 - [Chrome Side Panel: Full Guide for Power Users (2026)](https://www.superchargebrowser.com/library/chrome-side-panel-guide/)
+- [Chrome Tab Blocker? What the 3 Layers Actually Do (2026)](https://www.superchargebrowser.com/library/chrome-tab-blocker-prevent-opening/)
 - [Chrome Tab Groups on a Chromebook: 8 Swatches (2026)](https://www.superchargebrowser.com/library/chrome-tab-groups-chromebook/)
 - [Chrome Tab Groups: Complete Guide for Power Users (2026)](https://www.superchargebrowser.com/library/chrome-tab-groups-complete-guide/)
 - [Chrome Tab Manager on Small Screens: 3 Layout Fixes (2026)](https://www.superchargebrowser.com/library/chrome-tab-manager-small-screen/)
@@ -480,6 +482,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Edge Sleeping Tabs (2026): What the 15-Minute Change Means](https://www.superchargebrowser.com/library/edge-improved-sleeping-tabs-2026/)
 - [Full Screen Screenshot in Chrome: 4 Tools That Fit (2026)](https://www.superchargebrowser.com/library/full-screen-screenshot-chrome/)
 - [Google Chrome Helper High Memory on Mac? 4 Fixes (2026)](https://www.superchargebrowser.com/library/chrome-helper-high-memory-mac/)
+- [Google Vids Screen Recorder: 30-Min Cap, Drive File (2026)](https://www.superchargebrowser.com/library/google-vids-screen-recorder-chrome/)
 - [How Chrome Manages Memory in 2026: Architecture and Leaks](https://www.superchargebrowser.com/library/chrome-memory-management-deep-dive/)
 - [How Do You Customize Chrome's Vertical Tab Sidebar? (2026)](https://www.superchargebrowser.com/library/customize-vertical-tabs-chrome-settings/)
 - [How Much RAM Does Chrome Use? Per-Tab Tests (2026)](https://www.superchargebrowser.com/library/chrome-ram-usage-per-tab-2026/)
@@ -519,6 +522,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Loon Chrome Extension: Status, Safety & What It Does (2026)](https://www.superchargebrowser.com/library/loon-chrome-extension-explained/)
 - [Manifest V2 vs V3: What Actually Dies in August 2026](https://www.superchargebrowser.com/library/chrome-manifest-v2-vs-v3-extensions/)
 - [Missing Arc Spaces in Chrome? Get Them Back in 5 Minutes](https://www.superchargebrowser.com/library/arc-spaces-chrome-extension/)
+- [New Year Chrome Tab Reset: 7 Steps to Start Clean](https://www.superchargebrowser.com/library/new-year-chrome-tab-reset-checklist/)
 - [Night Tint Strength in Chrome: 5 Levels Explained (2026)](https://www.superchargebrowser.com/library/adjust-night-tint-strength-chrome/)
 - [OpenAI's New ChatGPT Extension: 3 Things to Know (2026)](https://www.superchargebrowser.com/library/openai-chatgpt-chrome-extension-2026/)
 - [Pomodoro Timer Chrome: 25-Minute Focus Session Setup (2026)](https://www.superchargebrowser.com/library/focus-session-breaks-chrome/)
@@ -530,6 +534,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Reduce Chrome Memory While Watching Video: 3 Steps (2026)](https://www.superchargebrowser.com/library/reduce-chrome-memory-while-watching-video/)
 - [Screen Record No Watermark, Free? 5 Steps (2026)](https://www.superchargebrowser.com/library/screen-record-no-watermark-free-chrome/)
 - [Screen Recording to GIF for Slack & Discord (2026)](https://www.superchargebrowser.com/library/screen-recording-to-gif-slack-discord-2026/)
+- [Shortcut to Reopen Closed Tabs in Chrome: 3 Methods (2026)](https://www.superchargebrowser.com/library/reopen-closed-tabs-chrome/)
 - [Should You Enable Preload Pages in Chrome? (2026 Guide)](https://www.superchargebrowser.com/library/chrome-preload-pages-setting/)
 - [Sleeping Tabs Don't Exist in Chrome — But This Does (2026)](https://www.superchargebrowser.com/library/chrome-sleeping-tabs-guide/)
 - [STOP Extensions Stealing Your AI Chats: 5 Checks (2026)](https://www.superchargebrowser.com/library/chrome-extensions-stealing-ai-chats/)
