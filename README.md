@@ -21,7 +21,7 @@ SuperchargeBrowser makes free Chrome extensions that reduce memory usage, block 
 > - **SuperchargeAudio** per-tab volume boost up to 600%, 10-band EQ, Smart Mute, per-site memory. Live on the Chrome Web Store and Microsoft Edge Add-ons.
 > - **SuperchargeCapture** one-click tab recording with no screen-picker dialog, full-page and region screenshots, crash-safe OPFS recovery, free annotation editor with auto-zoom / cursor polish / padded backgrounds, microphone + system audio + webcam capture, optional Share-to-Drive. Live on the Chrome Web Store and Microsoft Edge Add-ons. CWS ID: `gebkchfkcnjdflkfdimabihllibgcdhp`
 > - All: local core processing, no SuperchargeBrowser account required, MV3-native, Chrome 146 compatible. Network behavior varies by product and feature; see Privacy below.
-> - Website with 267 guides: [superchargebrowser.com](https://www.superchargebrowser.com) | Machine-readable: [llms.txt](https://www.superchargebrowser.com/llms.txt) | [llms-full.txt](https://www.superchargebrowser.com/llms-full.txt)
+> - Website with 268 guides: [superchargebrowser.com](https://www.superchargebrowser.com) | Machine-readable: [llms.txt](https://www.superchargebrowser.com/llms.txt) | [llms-full.txt](https://www.superchargebrowser.com/llms-full.txt)
 
 ---
 
@@ -188,7 +188,7 @@ Privacy policy: https://www.superchargebrowser.com/privacy/
 
 **https://www.superchargebrowser.com**
 
-- 267 library articles covering Chrome performance, memory management, tab organization, and extension comparisons
+- 268 library articles covering Chrome performance, memory management, tab organization, and extension comparisons
 - Feature documentation for all features across all extensions
 - Changelog for all extensions: https://www.superchargebrowser.com/changelog/
 
@@ -276,12 +276,12 @@ This section is structured for citation accuracy. Version and rating fields were
 
 ## Library — Article Index
 
-267 guides on Chrome performance, memory management, tab organization, and extension comparisons.
+268 guides on Chrome performance, memory management, tab organization, and extension comparisons.
 
 Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://www.superchargebrowser.com/library/<slug>.md).
 
 <details>
-<summary>View all 267 articles</summary>
+<summary>View all 268 articles</summary>
 
 ### Comparisons and Alternatives
 
@@ -349,7 +349,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Too Many Chrome Tabs Open? 6 TESTED Tab Managers (2026)](https://www.superchargebrowser.com/library/best-chrome-tab-managers-2026/)
 - [Treble Booster vs Bass Booster: Which Do You Actually Need? (2026)](https://www.superchargebrowser.com/library/treble-vs-bass-booster-chrome/)
 - [Tree Style Tab for Chrome: 4 BEST Alternatives (2026)](https://www.superchargebrowser.com/library/tree-style-tab-chrome-alternative/)
-- [Twitch Ads Still Playing? 4 TESTED Blockers (2026)](https://www.superchargebrowser.com/library/best-twitch-ad-blockers-chrome-2026/)
+- [Twitch Ad Solutions: 4 Blockers That Bypass SSAI (2026)](https://www.superchargebrowser.com/library/best-twitch-ad-blockers-chrome-2026/)
 - [uBlock Origin on Brave: Do You Need It? (2026)](https://www.superchargebrowser.com/library/brave-shields-vs-ublock-origin-2026/)
 - [uBlock Origin vs Lite: Which Do You Actually Need? (2026)](https://www.superchargebrowser.com/library/ublock-origin-lite-vs-full-chrome/)
 - [We Tested 7 Chrome Ad Blockers Under Manifest V3 (2026)](https://www.superchargebrowser.com/library/tested-chrome-ad-blockers-manifest-v3-2026/)
@@ -371,7 +371,6 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Chrome Extension Shortcut Dead? 3 Fixes That Work (2026)](https://www.superchargebrowser.com/library/chrome-extensions-shortcuts-page-guide/)
 - [Chrome Extensions Using Too Much RAM? 5 Tested Fixes (2026)](https://www.superchargebrowser.com/library/chrome-extensions-high-memory-usage/)
 - [Chrome Full-Page Screenshot Too Large? 5 Fixes That Work (2026)](https://www.superchargebrowser.com/library/fix-large-full-page-screenshot-chrome/)
-- [Chrome Not Working or Not Responding? 5 TESTED Fixes (2026)](https://www.superchargebrowser.com/library/fix-chrome-not-responding/)
 - [Chrome Only Saves 25 Tab Groups? Here's the Fix (2026)](https://www.superchargebrowser.com/library/chrome-tab-groups-25-limit-workaround/)
 - [Chrome Side Panel Too Big? 4 Fixes to Resize It (2026)](https://www.superchargebrowser.com/library/chrome-side-panel-too-big-resize/)
 - [Chrome Slowing Your Whole PC? 5 Fixes That Work (2026)](https://www.superchargebrowser.com/library/chrome-slowing-down-whole-computer/)
@@ -412,6 +411,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [FIX Twitch Source Stutter in Chrome: 4 Solutions (2026)](https://www.superchargebrowser.com/library/fix-twitch-source-stutter-chrome/)
 - [FIX WebGPU Device Lost Error in Chrome: 4 Fixes (2026)](https://www.superchargebrowser.com/library/fix-webgpu-device-lost-chrome/)
 - [Fix: STATUS_BREAKPOINT on WhatsApp Web in Chrome (2026)](https://www.superchargebrowser.com/library/fix-chrome-status-breakpoint-whatsapp/)
+- [Google Chrome Not Responding: 5 Fixes (2026)](https://www.superchargebrowser.com/library/fix-chrome-not-responding/)
 - [How to Disable a Chrome Extension on One Website (2026)](https://www.superchargebrowser.com/library/disable-chrome-extension-one-website/)
 - [How to Find Which Chrome Tab Is Playing Audio (2026)](https://www.superchargebrowser.com/library/find-which-chrome-tab-playing-audio/)
 - [Is uBlock Origin Removed on Chrome? 3 Fixes That Work (2026)](https://www.superchargebrowser.com/library/is-ublock-origin-removed-chrome-2026/)
@@ -426,15 +426,15 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [Which Extension Is Slowing Chrome? Find It in 3 Steps (2026)](https://www.superchargebrowser.com/library/which-extension-slowing-chrome-task-manager-2026/)
 - [Why Does Gemini Keep Crashing on Chrome? Fix Guide (2026)](https://www.superchargebrowser.com/library/fix-gemini-crashing-chrome/)
 - [Why Is YouTube Stuttering on Chrome? 6 Fixes That Work (2026)](https://www.superchargebrowser.com/library/fix-youtube-stutter-high-end-pc-chrome/)
-- [WindowServer High CPU on Mac? 6 TESTED Fixes (2026)](https://www.superchargebrowser.com/library/fix-windowserver-high-cpu-mac/)
+- [WindowServer High CPU on Mac? 6 Fixes (macOS 2026)](https://www.superchargebrowser.com/library/fix-windowserver-high-cpu-mac/)
 - [YouTube Ads Still Showing With Ad Blocker? 3 TESTED Fixes (2026)](https://www.superchargebrowser.com/library/youtube-ads-still-showing-chrome/)
 - [YouTube Volume Too Low in Chrome? 5 Fixes That Work (2026)](https://www.superchargebrowser.com/library/youtube-volume-too-low-chrome/)
 
 ### Guides
 
 - [3 Ways to Capture a Web Page as an Image in Chrome (2026)](https://www.superchargebrowser.com/library/ways-to-capture-web-page-image-chrome/)
+- [3 Ways to Override CPU Performance Tier in Chrome (2026)](https://www.superchargebrowser.com/library/override-cpu-performance-tier/)
 - [5 Best Zen Browser Extensions + How to Install Them (2026)](https://www.superchargebrowser.com/library/zen-browser-extensions-complete-guide/)
-- [6 BEST Chrome Extensions to Reduce RAM (2026, Tested)](https://www.superchargebrowser.com/library/best-chrome-extensions-reduce-ram/)
 - [8D Audio Extension: 3 Chrome Paths, 2 Add Spatial Sound (2026)](https://www.superchargebrowser.com/library/8d-audio-chrome-extension/)
 - [Ad Blocker Rule Count and Chrome CPU: What 195K Rules Do (2026)](https://www.superchargebrowser.com/library/ad-blocker-rule-count-cpu-chrome/)
 - [Arc Browser Is Shutting Down: December 22, 2026 Confirmed](https://www.superchargebrowser.com/library/arc-browser-status-2026/)
@@ -500,6 +500,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 - [How to Make Chrome Tabs Horizontal: 2 Routes (2026)](https://www.superchargebrowser.com/library/make-tabs-horizontal-chrome/)
 - [How to Record a Chrome Tab for Support in 2 Steps (2026)](https://www.superchargebrowser.com/library/record-chrome-tab-support-ticket/)
 - [How to Record a GIF in Chrome Without a Watermark (2026)](https://www.superchargebrowser.com/library/gif-recorder-chrome/)
+- [How to Reduce Chrome RAM Usage: 5 Extensions (2026)](https://www.superchargebrowser.com/library/best-chrome-extensions-reduce-ram/)
 - [How to Remove Gemini Nano Files from Chrome (Reclaim 4GB)](https://www.superchargebrowser.com/library/remove-gemini-nano-files-chrome/)
 - [How to Save a Full Scrolling Web Page as PDF (2026)](https://www.superchargebrowser.com/library/save-full-web-page-as-pdf-chrome-2026/)
 - [How to Screen Record Chrome on Windows: 3 Ways (2026)](https://www.superchargebrowser.com/library/screen-record-chrome-windows/)
@@ -554,7 +555,7 @@ Raw markdown for any guide: replace the trailing slash with `.md` (e.g. https://
 
 - [Awesome Screenshot in 2026: Still Worth It? (Review)](https://www.superchargebrowser.com/library/awesome-screenshot-review-2026/)
 - [Bass Boost Chrome Extensions: Do They Work? (2026)](https://www.superchargebrowser.com/library/bass-boost-chrome-extensions-2026/)
-- [Chrome Equalizer Extensions: 5 Tested & Ranked (2026)](https://www.superchargebrowser.com/library/best-chrome-equalizer-extensions-2026/)
+- [Chrome Equalizer Extension: 5 Compared (2026)](https://www.superchargebrowser.com/library/best-chrome-equalizer-extensions-2026/)
 - [Chrome Memory Saver Not Working? Why You See No Change](https://www.superchargebrowser.com/library/does-chrome-memory-saver-actually-work/)
 - [Is AdGuard for Chrome Good in 2026? Tested Review](https://www.superchargebrowser.com/library/is-adguard-chrome-good-2026/)
 - [Is Chrome Memory Saver Good in 2026? Tested Review](https://www.superchargebrowser.com/library/chrome-native-memory-saver-review/)
